@@ -1,0 +1,44 @@
+{
+  "eventos": [
+    {
+      "id": "1",
+      "nombre": "Taller React",
+      "fecha": "2026-07-10",
+      "lugar": "Auditorio A"
+    },
+    {
+      "id": "2",
+      "nombre": "Seminario IA",
+      "fecha": "2026-07-15",
+      "lugar": "Sala Virtual"
+    },
+    {
+      "nombre": "Taller Python",
+      "fecha": "2026-07-11",
+      "lugar": "Sala Virtual",
+      "id": "3"
+    }
+  ],
+  "participantes": [
+    {
+      "id": "1",
+      "nombre": "Juan Pérez",
+      "correo": "juan@gmail.com",
+      "telefono": "950451263"
+    },
+    {
+      "id": "2",
+      "nombre": "María López",
+      "correo": "maria@gmail.com",
+      "telefono": "956231143"
+    }
+  ],
+  "inscripciones": [
+    {
+      "id": "1",
+      "eventoId": 1,
+      "participanteId": 1
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
